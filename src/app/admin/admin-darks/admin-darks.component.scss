@@ -34,3 +34,63 @@
    Bootstrap only ships spacing utilities up to `mt-5` (3rem), so the extra
    offset is declared here. */
 .table-toolbar { margin-top: 6rem; }
+
+@include media-breakpoint-down(md) {
+  .page-header-group,
+  .page-actions {
+    width: 100%;
+  }
+
+  .view-toggle {
+    width: 100%;
+
+    .btn {
+      flex: 1 1 50%;
+    }
+  }
+
+  .page-actions {
+    .action-half {
+      flex: 1 1 calc(50% - 0.25rem);
+    }
+
+    .action-full {
+      flex: 1 1 100%;
+    }
+  }
+
+  .table-toolbar {
+    position: relative;
+
+    .filters {
+      flex: 1 1 100%;
+    }
+
+    .filter-narrow {
+      flex: 1 1 calc(50% - 0.25rem);
+      min-width: 0;
+    }
+
+    .filter-item-assigned {
+      flex: 0 0 calc(50% - 0.25rem);
+      margin-right: 50%;
+      min-width: 0;
+    }
+
+    .filter-errors {
+      flex: 1 1 auto;
+    }
+
+    .filter-submit {
+      margin-left: auto;
+    }
+
+    .sort-controls {
+      position: absolute;
+      right: 0;
+      top: 2.875rem;
+      height: 2.375rem;
+      margin-left: 0 !important;
+    }
+  }
+}
